@@ -24,6 +24,10 @@ The agent used its search capabilities to retrieve relevant information about vi
 
 The agent explored the shopping request and generated relevant product search results to help find a compatible 35mm camera roll.
 
+**Screenshot:**
+
+![Agent Prompt Experiments](03-exploring-with-agents.png.png)
+
 ## Key Learnings
 
 - AI agents use tools to retrieve external information.
