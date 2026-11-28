@@ -1,0 +1,28 @@
+# Explore Text Analysis with AI
+
+## Objective
+
+Understand how AI uses Natural Language Processing (NLP) techniques to analyze text, summarize information, categorize content, and extract key details.
+
+## 1. Restart Conversation
+
+In the Computing History application, use the **Restart conversation** (💬) button to clear the conversation history.
+
+## 2. Explore Text Analysis
+
+Paste or type the provided prompt into the chat input. Use **SHIFT + ENTER** to create a new line if typing.
+
+**Screenshot:**
+
+![Agent Prompt Experiments](screenshots/04-exploring-AI-using-text.png)
+
+## 3. Key Learnings
+
+- Understand how AI processes and analyzes text.
+- Explore text summarization techniques.
+- Learn how AI categorizes text.
+- Extract important information from text using NLP.
+
+## Conclusion
+
+Explored how AI uses Natural Language Processing techniques to analyze text, summarize content, categorize information, and extract meaningful details.
