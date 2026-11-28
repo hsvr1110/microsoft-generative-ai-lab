@@ -40,9 +40,17 @@ The AI model explained how Artificial Intelligence could transform different sec
 
 1. **AI-powered Personal Assistants:** Tools such as Siri, Alexa, and Google Assistant help users manage schedules, set reminders, answer questions, and control smart devices.
 
+### Screenshot 1 – Initial Prompt
+
+![AI Future Prompt](screenshots/01-ai-future-prompt.png)
+
 2. **AI in Healthcare:** AI can assist healthcare professionals by analyzing medical data, supporting disease detection, and improving patient monitoring.
 
 **Observation:** The model used the context of the previous conversation to provide more specific examples without requiring the original question to be repeated.
+
+### Screenshot 2 – Follow-up Prompt
+
+![AI Daily Life Examples](screenshots/02-ai-daily-life-examples.png)
 
 ## 5. Key Concepts Explored
 - Generative Artificial Intelligence
