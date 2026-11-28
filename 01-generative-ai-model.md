@@ -1,15 +1,18 @@
 # Experiment 01: Exploring a Generative AI Model
 
 ## 1. Overview
+
 This experiment explores how a Generative AI model understands natural language prompts, generates contextual responses, and maintains conversation history during follow-up interactions.
 
 ## 2. Learning Objectives
+
 - Understand the fundamentals of Generative AI.
 - Explore how AI models interpret user prompts.
 - Observe context retention across multiple interactions.
 - Identify practical applications of AI in everyday life.
 
 ## 3. Platform
+
 **Microsoft Learn – AI Workloads**
 
 ## 4. Practical Exploration
@@ -17,6 +20,7 @@ This experiment explores how a Generative AI model understands natural language 
 ### Experiment 1: Understanding AI's Future Impact
 
 **Prompt:**
+
 > How will AI change our future?
 
 **Response Summary:**
@@ -29,30 +33,40 @@ The AI model explained how Artificial Intelligence could transform different sec
 - **Workplaces:** Automating repetitive tasks and improving productivity.
 - **Environment:** Supporting energy efficiency and environmental monitoring.
 
-**Observation:** The model generated a structured response covering multiple real-world applications of AI.
+**Observation:**
+
+The model generated a structured response covering multiple real-world applications of AI.
+
+**Screenshot 1 – Initial Prompt**
+
+![AI Future Prompt](screenshots/01-ai-future-prompt.png)
+
+---
 
 ### Experiment 2: Exploring Follow-up Questions
 
 **Follow-up Prompt:**
+
 > Mention any two examples to show how will this affect our daily lives?
 
 **Response Summary:**
 
 1. **AI-powered Personal Assistants:** Tools such as Siri, Alexa, and Google Assistant help users manage schedules, set reminders, answer questions, and control smart devices.
 
-### Screenshot 1 – Initial Prompt
-
-![AI Future Prompt](screenshots/01-ai-future-prompt.png)
-
 2. **AI in Healthcare:** AI can assist healthcare professionals by analyzing medical data, supporting disease detection, and improving patient monitoring.
 
-**Observation:** The model used the context of the previous conversation to provide more specific examples without requiring the original question to be repeated.
+**Observation:**
 
-### Screenshot 2 – Follow-up Prompt
+The model used the context of the previous conversation to provide more specific examples without requiring the original question to be repeated.
+
+**Screenshot 2 – Follow-up Prompt**
 
 ![AI Daily Life Examples](screenshots/02-ai-daily-life-examples.png)
 
+---
+
 ## 5. Key Concepts Explored
+
 - Generative Artificial Intelligence
 - Large Language Models (LLMs)
 - Natural Language Processing (NLP)
@@ -61,6 +75,7 @@ The AI model explained how Artificial Intelligence could transform different sec
 - Conversational AI
 
 ## 6. Key Learnings
+
 - Learned how Generative AI models process natural language prompts.
 - Understood how prompt clarity influences generated responses.
 - Explored context retention through follow-up questions.
@@ -68,7 +83,9 @@ The AI model explained how Artificial Intelligence could transform different sec
 - Observed how AI organizes information into structured responses.
 
 ## 7. Conclusion
+
 This experiment provided practical exposure to Generative AI and conversational interactions. It demonstrated how AI models generate meaningful responses, understand follow-up questions, and use conversation context to deliver relevant information.
 
 ## 8. Learning Resource
+
 [Microsoft Learn – AI Workloads](https://microsoftlearning.github.io/mslearn-ai-concepts/Instructions/exercises/00-ai-workloads.html)
