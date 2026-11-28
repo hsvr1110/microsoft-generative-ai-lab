@@ -39,7 +39,7 @@ The model generated a structured response covering multiple real-world applicati
 
 **Screenshot 1 – Initial Prompt**
 
-![AI Future Prompt](screenshots/01-ai-future-prompt.png)
+![AI Future Prompt](screenshots/01-ai-future-prompt.png.png)
 
 ---
 
@@ -61,7 +61,7 @@ The model used the context of the previous conversation to provide more specific
 
 **Screenshot 2 – Follow-up Prompt**
 
-![AI Daily Life Examples](screenshots/02-ai-daily-life-examples.png)
+![AI Daily Life Examples](screenshots/02-ai-daily-life-examples.png.png)
 
 ---
 
