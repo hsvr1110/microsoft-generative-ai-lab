@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/8fe8fddf-7500-4b4c-a743-8d211e0da350
+
 # Explore Computer Speech
 
 ## Objective
