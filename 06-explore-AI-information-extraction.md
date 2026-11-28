@@ -42,7 +42,7 @@ In the Computing History application, click the **Restart Conversation** (💬) 
 
 **Screenshot / Video:**
 
-<img width="791" height="429" alt="06-computer-Vision-usingAI" src="https://github.com/user-attachments/assets/d317abcd-b954-4dfe-a473-fd0ca19189e6" />
+<img width="800" height="371" alt="05-explore-information-extraction" src="https://github.com/user-attachments/assets/ec087a9a-8304-4dd4-9197-55fab3545502" />
 
 
 ## Conclusion
