@@ -26,7 +26,7 @@ The agent explored the shopping request and generated relevant product search re
 
 **Screenshot:**
 
-![Agent Prompt Experiments](03-exploring-with-agents.png.png)
+![Agent Prompt Experiments](screenshots/03-exploring-with-agents.png.png)
 
 ## Key Learnings
 
